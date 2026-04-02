@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (large, downloadable)
+data/
+
+# Model weights (large binary files)
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.pkl
+
+# Compressed archives
+*.tar.gz
+*.zip
+*.gz
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
